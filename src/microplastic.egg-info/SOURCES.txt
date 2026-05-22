@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/microplastic/__init__.py
+src/microplastic/core.py
+src/microplastic.egg-info/PKG-INFO
+src/microplastic.egg-info/SOURCES.txt
+src/microplastic.egg-info/dependency_links.txt
+src/microplastic.egg-info/requires.txt
+src/microplastic.egg-info/top_level.txt
+tests/test_phase1.py
